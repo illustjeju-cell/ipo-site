@@ -1,23 +1,23 @@
 {
- "updated": "2026-11-29T17:58:14",
+ "updated": "2026-11-30T09:58:22",
  "items": [
   {
    "corp_code": "00116426",
    "corp_name": "이렘",
    "stage": "확정",
-   "rcept_no": "20261123000256",
-   "rcept_dt": "20261123",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000256",
-   "filings": 4,
+   "rcept_no": "20261130001578",
+   "rcept_dt": "20261130",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001578",
+   "filings": 5,
    "filings_nm": [
     "[발행조건확정]증권신고서(지분증권)",
     "[기재정정]증권신고서(지분증권)",
     "[기재정정]증권신고서(지분증권)",
-    "[발행조건확정]증권신고서(지분증권)"
+    "[발행조건확정]증권신고서(지분증권)",
+    "증권발행실적보고서"
    ],
    "sub_start": "2026-04-23",
    "sub_end": "2026-04-23",
-   "listing_date": "2026-12-11",
    "debug": {
     "_경쟁률수": "0",
     "_역산전체": "{}",
@@ -1638,17 +1638,18 @@
   {
    "corp_code": "01795859",
    "corp_name": "엔키화이트햇",
-   "stage": "예정",
-   "rcept_no": "20261118000343",
-   "rcept_dt": "20261118",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000343",
-   "filings": 5,
+   "stage": "확정",
+   "rcept_no": "20261130001191",
+   "rcept_dt": "20261130",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001191",
+   "filings": 6,
    "filings_nm": [
     "[첨부추가]증권신고서(지분증권)",
     "[기재정정]증권신고서(지분증권)",
     "[기재정정]증권신고서(지분증권)",
     "[첨부정정]증권신고서(지분증권)",
-    "[기재정정]증권신고서(지분증권)"
+    "[기재정정]증권신고서(지분증권)",
+    "[발행조건확정]증권신고서(지분증권)"
    ],
    "sub_start": "2026-12-01",
    "sub_end": "2026-12-02",
@@ -1674,14 +1675,15 @@
   {
    "corp_code": "02040710",
    "corp_name": "우리투자제1호기업인수목적",
-   "stage": "예정",
-   "rcept_no": "20261106000449",
-   "rcept_dt": "20261106",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261106000449",
-   "filings": 2,
+   "stage": "확정",
+   "rcept_no": "20261130001296",
+   "rcept_dt": "20261130",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001296",
+   "filings": 3,
    "filings_nm": [
     "증권신고서(지분증권)",
-    "[기재정정]증권신고서(지분증권)"
+    "[기재정정]증권신고서(지분증권)",
+    "[발행조건확정]증권신고서(지분증권)"
    ],
    "sub_start": "2026-12-02",
    "sub_end": "2026-12-03",

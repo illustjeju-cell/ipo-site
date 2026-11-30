@@ -1,103 +1,159 @@
 {
- "date": "2026-11-27",
- "collected_at": "2026-11-30T03:00+09:00",
- "scanned": 4324,
+ "date": "2026-11-30",
+ "collected_at": "2026-11-30T19:01+09:00",
+ "scanned": 4325,
  "upper": [
   {
-   "name": "코스모로보틱스",
-   "code": "439960",
+   "name": "엑스게이트",
+   "code": "356680",
    "market": "KOSDAQ",
-   "close": 5720,
-   "ratio": 30.0,
-   "value": 35202
+   "close": 18550,
+   "ratio": 29.99,
+   "value": 215692
   },
   {
-   "name": "앤로보틱스",
-   "code": "138360",
+   "name": "아이씨티케이",
+   "code": "456010",
    "market": "KOSDAQ",
-   "close": 1483,
+   "close": 23200,
    "ratio": 29.97,
-   "value": 29550
+   "value": 32677
   },
   {
-   "name": "휴림에이텍",
-   "code": "078590",
+   "name": "씨메스로보틱스",
+   "code": "475400",
    "market": "KOSDAQ",
-   "close": 4405,
-   "ratio": 29.94,
-   "value": 23693
-  },
-  {
-   "name": "대성하이텍",
-   "code": "129920",
-   "market": "KOSDAQ",
-   "close": 7950,
-   "ratio": 29.9,
-   "value": 18846
-  },
-  {
-   "name": "제닉스로보틱스",
-   "code": "381620",
-   "market": "KOSDAQ",
-   "close": 8020,
+   "close": 24150,
    "ratio": 29.98,
-   "value": 17771
+   "value": 9194
   },
   {
-   "name": "큐리언트",
-   "code": "115180",
-   "market": "KOSDAQ",
-   "close": 15730,
-   "ratio": 30.0,
-   "value": 7608
+   "name": "인디에프",
+   "code": "014990",
+   "market": "KOSPI",
+   "close": 2760,
+   "ratio": 29.88,
+   "value": 5385
   },
   {
-   "name": "크라우드웍스",
-   "code": "355390",
+   "name": "인탑스",
+   "code": "049070",
    "market": "KOSDAQ",
-   "close": 760,
+   "close": 18790,
+   "ratio": 29.94,
+   "value": 1956
+  },
+  {
+   "name": "한성기업",
+   "code": "003680",
+   "market": "KOSPI",
+   "close": 4240,
+   "ratio": 29.86,
+   "value": 1697
+  },
+  {
+   "name": "예선테크",
+   "code": "250930",
+   "market": "KOSDAQ",
+   "close": 1543,
+   "ratio": 29.99,
+   "value": 1318
+  },
+  {
+   "name": "형지엘리트",
+   "code": "093240",
+   "market": "KOSPI",
+   "close": 1791,
+   "ratio": 29.97,
+   "value": 1286
+  },
+  {
+   "name": "휴럼",
+   "code": "353190",
+   "market": "KOSDAQ",
+   "close": 1545,
+   "ratio": 29.94,
+   "value": 998
+  },
+  {
+   "name": "뉴보텍",
+   "code": "060260",
+   "market": "KOSDAQ",
+   "close": 673,
+   "ratio": 29.92,
+   "value": 615
+  },
+  {
+   "name": "파인텍",
+   "code": "131760",
+   "market": "KOSDAQ",
+   "close": 1051,
    "ratio": 29.91,
-   "value": 7295
+   "value": 361
   },
   {
-   "name": "에스피시스템스",
-   "code": "317830",
+   "name": "에스앤더블류",
+   "code": "103230",
    "market": "KOSDAQ",
-   "close": 4580,
-   "ratio": 29.93,
-   "value": 2818
+   "close": 1791,
+   "ratio": 29.97,
+   "value": 336
   },
   {
-   "name": "쏘닉스",
-   "code": "088280",
+   "name": "국영지앤엠",
+   "code": "006050",
    "market": "KOSDAQ",
-   "close": 3645,
-   "ratio": 29.95,
-   "value": 1418
+   "close": 2650,
+   "ratio": 29.9,
+   "value": 325
   },
   {
    "name": "퀀텀레일",
    "code": "070300",
    "market": "KOSDAQ",
-   "close": 235,
-   "ratio": 29.83,
-   "value": 1253
+   "close": 305,
+   "ratio": 29.79,
+   "value": 261
   },
   {
-   "name": "영흥",
-   "code": "012160",
-   "market": "KOSPI",
-   "close": 1970,
-   "ratio": 29.95,
-   "value": 1120
-  },
-  {
-   "name": "더코디",
-   "code": "224060",
+   "name": "웹스",
+   "code": "196700",
    "market": "KOSDAQ",
-   "close": 1431,
+   "close": 1033,
+   "ratio": 29.94,
+   "value": 222
+  },
+  {
+   "name": "SG글로벌",
+   "code": "001380",
+   "market": "KOSPI",
+   "close": 703,
+   "ratio": 29.94,
+   "value": 199
+  },
+  {
+   "name": "에이전트AI",
+   "code": "060900",
+   "market": "KOSDAQ",
+   "close": 1487,
+   "ratio": 29.98,
+   "value": 188
+  },
+  {
+   "name": "엘디티",
+   "code": "096870",
+   "market": "KOSDAQ",
+   "close": 1700,
    "ratio": 29.97,
-   "value": 382
+   "value": 161
+  },
+  {
+   "name": "세림B&G",
+   "code": "340440",
+   "market": "KOSDAQ",
+   "close": 2340,
+   "ratio": 30.0,
+   "value": 139
   }
  ],
  "lower": []
