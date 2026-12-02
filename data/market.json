@@ -1,7 +1,64 @@
 {
  "date": "2026-12-02",
- "collected_at": "2026-12-02T09:02+09:00",
+ "collected_at": "2026-12-03T07:57+09:00",
  "scanned": 4327,
- "upper": [],
+ "upper": [
+  {
+   "name": "카페24",
+   "code": "042000",
+   "market": "KOSDAQ",
+   "close": 18100,
+   "ratio": 29.94,
+   "value": 21116
+  },
+  {
+   "name": "애니플러스",
+   "code": "310200",
+   "market": "KOSDAQ",
+   "close": 2730,
+   "ratio": 30.0,
+   "value": 19792
+  },
+  {
+   "name": "선도전기",
+   "code": "007610",
+   "market": "KOSPI",
+   "close": 4095,
+   "ratio": 30.0,
+   "value": 14355
+  },
+  {
+   "name": "모비스",
+   "code": "250060",
+   "market": "KOSDAQ",
+   "close": 3215,
+   "ratio": 29.9,
+   "value": 8828
+  },
+  {
+   "name": "대원전선우",
+   "code": "006345",
+   "market": "KOSPI",
+   "close": 9760,
+   "ratio": 29.96,
+   "value": 2454
+  },
+  {
+   "name": "케이지에이",
+   "code": "455180",
+   "market": "KOSDAQ",
+   "close": 1066,
+   "ratio": 30.0,
+   "value": 1243
+  },
+  {
+   "name": "석경에이티",
+   "code": "357550",
+   "market": "KOSDAQ",
+   "close": 38350,
+   "ratio": 30.0,
+   "value": 485
+  }
+ ],
  "lower": []
 }
