@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "collected_at": "2026-12-04T11:06+09:00",
+ "collected_at": "2026-12-04T12:23+09:00",
  "scanned": 4328,
  "upper": [
   {
@@ -9,7 +9,7 @@
    "market": "KOSDAQ",
    "close": 42500,
    "ratio": 29.97,
-   "value": 43327
+   "value": 45550
   },
   {
    "name": "비츠로시스",
@@ -17,7 +17,7 @@
    "market": "KOSDAQ",
    "close": 955,
    "ratio": 29.93,
-   "value": 2676
+   "value": 2744
   },
   {
    "name": "파인텍",
@@ -25,7 +25,7 @@
    "market": "KOSDAQ",
    "close": 1474,
    "ratio": 29.98,
-   "value": 1391
+   "value": 1409
   },
   {
    "name": "라닉스",
@@ -33,7 +33,7 @@
    "market": "KOSDAQ",
    "close": 1738,
    "ratio": 29.99,
-   "value": 1286
+   "value": 1334
   },
   {
    "name": "퀀텀레일",
@@ -41,7 +41,7 @@
    "market": "KOSDAQ",
    "close": 439,
    "ratio": 29.88,
-   "value": 315
+   "value": 349
   }
  ],
  "lower": []
