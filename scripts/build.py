@@ -106,8 +106,8 @@ def action_btns(x):
     btns = []
     bu = broker_url(x)
     if bu:
-        btns.append(f'<a href="{bu}" target="_blank" rel="noopener" style="display:block;text-align:center;background:#123a6d;color:#fff;font-size:19px;font-weight:800;padding:18px 14px;border-radius:14px;text-decoration:none">🏦 {esc(broker_name(x))} 공모주 청약 바로가기</a>')
-    btns.append(f'<a href="/calculator.html?price={x.get("price_final") or x.get("price_high") or ""}&name={esc(x["corp_name"])}&ratio={x.get("demand_ratio") or ""}" style="display:block;text-align:center;background:#eef3fa;color:#123a6d;font-size:19px;font-weight:800;padding:18px 14px;border-radius:14px;text-decoration:none;border:2px solid #123a6d">🧮 이 종목 증거금 계산하기</a>')
+        btns.append(f'<a href="{bu}" target="_blank" rel="noopener" style="display:block;text-align:center;background:#FF6A00;color:#fff;font-size:19px;font-weight:800;padding:18px 14px;border-radius:14px;text-decoration:none;box-shadow:0 4px 14px rgba(255,106,0,.45)">🏦 {esc(broker_name(x))} 공모주 청약 바로가기</a>')
+    btns.append(f'<a href="/calculator.html?price={x.get("price_final") or x.get("price_high") or ""}&name={esc(x["corp_name"])}&ratio={x.get("demand_ratio") or ""}" style="display:block;text-align:center;background:#FFF7EF;color:#D35400;font-size:19px;font-weight:800;padding:18px 14px;border-radius:14px;text-decoration:none;border:2px solid #FF6A00">🧮 이 종목 증거금 계산하기</a>')
     return '<div style="display:flex;flex-direction:column;gap:10px;margin:18px 0">' + "".join(btns) + "</div>"
 
 def price_line(x):
@@ -236,7 +236,7 @@ def detail_og(x, today):
     if ld: bits.append(f"상장 {mdd(ld)}")
     return ogt, " · ".join(bits)
 
-def detail(x, today, img=""):
+def detail(x, today, img="", items=None):
     rows = []
     def row(k, v):
         if v: rows.append(f"<tr><th>{k}</th><td>{esc(v)}</td></tr>")
@@ -249,15 +249,19 @@ def detail(x, today, img=""):
     if x.get("demand_ratio"): row("수요예측 경쟁률", f"{x['demand_ratio']:,} : 1")
     if x.get("lockup_pct"): row("의무보유확약", f"{x['lockup_pct']}%")
     if x.get("listing_date"): row("상장예정일", x["listing_date"])
+    hot1, hot1_code = hot_banner(x, items, today)
+    hot2, _hot2_code = hot_banner(x, items, today, exclude={hot1_code} if hot1_code else ())
     body = f"""<h1>{esc(x['corp_name'])} 공모주 청약 일정·공모가</h1>
 <p class="lead">{esc(price_line(x))} · {esc(x.get('underwriter') or '')}</p>
 {score_box(x)}
+{decision_banner(x, today)}
+{hot1}
 {ad("detail-top")}
 <table class="facts">{"".join(rows)}</table>
 {action_btns(x)}
-{decision_banner(x, today)}
 {ics_link(x)}
 <p class="src">출처: <a href="{esc(x['dart_url'])}" rel="nofollow">DART 공시 원문</a> ({esc(x['rcept_dt'])} 접수)</p>
+{hot2}
 {ad("detail-bottom")}"""
     _ogt, _ogd = detail_og(x, today)
     return head(f"{x['corp_name']} 공모주 청약 일정·공모가 | 공모주 나침반",
@@ -578,12 +582,99 @@ def decision_kind(x, today):
     return "+".join(kinds) if kinds else None
 
 def decision_banner(x, today):
-    if not decision_kind(x, today): return ""
-    return (f'<a href="/g/{x["corp_code"]}.html" style="display:block;text-align:center;background:#fdf6e0;color:#7a5b00;'
-            f'font-size:17px;font-weight:800;padding:16px 14px;border-radius:14px;text-decoration:none;border:2px solid #e3c766;margin:0 0 14px">'
-            f'📖 {esc(x["corp_name"])} 결정 글 — 마감·시나리오 숫자 정리 보기</a>')
+    """상세 도입부 결정 글 배너 (2026-12-04 강화): 문구에 실제 숫자를 넣어 후킹한다.
+    deadline이면 균등 증거금·비례 기대표, listing이면 시초가 시나리오를 건다."""
+    kind = decision_kind(x, today)
+    if not kind: return ""
+    name = esc(x["corp_name"])
+    if "deadline" in kind:
+        se = _d(x["sub_end"]); price = x.get("price_final") or x.get("price_high")
+        txt = f"📖 {name} 청약 {se.month}월 {se.day}일 마감 {dday(x['sub_end'], today)} — 균등 증거금 {price * 10 // 2:,}원·비례 기대표 정리 보기"
+    else:
+        ld = _d(x["listing_date"])
+        txt = f"📖 {name} {ld.month}월 {ld.day}일 상장 {dday(x['listing_date'], today)} — 시초가 시나리오별 균등 1주 차익 정리 보기"
+    return (f'<a href="/g/{x["corp_code"]}.html" style="display:block;text-align:center;background:#FFF1E0;color:#9A4A00;'
+            f'font-size:18px;font-weight:800;padding:18px 14px;border-radius:14px;text-decoration:none;border:2px solid #FF6A00;margin:0 0 10px">'
+            f'{txt}</a>')
 
-def decision_page(x, today, kind, tips, img=""):
+def hot_banner(x, items, today, exclude=()):
+    """순환 배너 (2026-12-04 신설): 지금 보고 있는 종목 말고, 청약 마감·상장·청약 시작이
+    임박한 다른 종목을 후킹 문구로 걸어 그 종목 페이지로 이동시킨다 (페이지 이동 = 광고 재노출).
+    반환: (html, corp_code) — 고른 게 없으면 ("", None). 숫자는 데이터에 있는 것만 쓴다."""
+    if not items: return "", None
+    skip = {x["corp_code"]} | set(exclude or ())
+    t = today.isoformat()
+    soon = (today + datetime.timedelta(days=14)).isoformat()
+    def cands(key, lo=None):
+        out = [y for y in items if y["corp_code"] not in skip and y.get(key) and (lo or t) <= y[key] <= soon]
+        return sorted(out, key=lambda y: y[key])
+    pick, mode = None, ""
+    c = cands("sub_end")
+    if c: pick, mode = c[0], "deadline"
+    if not pick:
+        c = cands("listing_date")
+        if c: pick, mode = c[0], "listing"
+    if not pick:
+        c = sorted((y for y in items if y["corp_code"] not in skip and y.get("sub_start") and y["sub_start"] >= t),
+                   key=lambda y: y["sub_start"])
+        if c: pick, mode = c[0], "start"
+    if not pick: return "", None
+    name = esc(pick["corp_name"])
+    if mode == "deadline":
+        bits = []
+        pl = price_line(pick)
+        if pl != "공모가 미정": bits.append(pl)
+        if pick.get("demand_ratio"): bits.append(f"수요예측 경쟁률 {pick['demand_ratio']:,} : 1")
+        mid = " · ".join(bits)
+        txt = f"⏰ {name} 청약 {mdd(pick['sub_end'])} 마감 {dday(pick['sub_end'], today)}" + (f" — {mid} 확인하기" if mid else " 확인하기")
+    elif mode == "listing":
+        mid = f"확정가 {won(pick['price_final'])}" if pick.get("price_final") else ""
+        txt = f"🚀 {name} {mdd(pick['listing_date'])} 상장 {dday(pick['listing_date'], today)}" + (f" — {mid} 확인하기" if mid else " 확인하기")
+    else:
+        pl = price_line(pick)
+        txt = f"📅 {name} 청약 {mdd(pick['sub_start'])} 시작 {dday(pick['sub_start'], today)}" + (f" — {pl} 확인하기" if pl != "공모가 미정" else " 확인하기")
+    href = f"/g/{pick['corp_code']}.html" if decision_kind(pick, today) else f"/i/{pick['corp_code']}.html"
+    return (f'<a href="{href}" style="display:block;text-align:center;background:#E8323A;color:#fff;'
+            f'font-size:18px;font-weight:800;padding:18px 14px;border-radius:14px;text-decoration:none;border:2px solid #E8323A;box-shadow:0 4px 14px rgba(232,50,58,.4);margin:0 0 14px">'
+            f'{txt}</a>'), pick["corp_code"]
+
+def decision_cards(x, items, today):
+    """결정 글 하단 순환 (2026-12-04 신설): 다른 결정 글들을 큰 배너 카드로 걸어
+    결정 글끼리 돌게 한다. 반환: (html, [corp_code...])."""
+    if not items: return "", []
+    cands = []
+    t = today.isoformat()
+    for y in items:
+        if y["corp_code"] == x["corp_code"]: continue
+        k = decision_kind(y, today)
+        if not k: continue
+        # 순환 카드에는 아직 안 지난 일정만 건다 — decision_kind는 마감 후 2일까지 글을 만들지만,
+        # 끝난 청약에 '균등 증거금부터'라고 거는 건 틀린 후킹이라 제외한다.
+        live = []
+        if "deadline" in k and y.get("sub_end") and y["sub_end"] >= t: live.append("deadline")
+        if "listing" in k and y.get("listing_date") and y["listing_date"] >= t: live.append("listing")
+        if not live: continue
+        k = "+".join(live)
+        key = y.get("sub_end") if "deadline" in k else y.get("listing_date")
+        cands.append((key or "9999", y, k))
+    if not cands: return "", []
+    cands.sort(key=lambda z: z[0])
+    cards, codes = [], []
+    for _key, y, k in cands[:2]:
+        name = esc(y["corp_name"])
+        if "deadline" in k:
+            se = _d(y["sub_end"]); price = y.get("price_final") or y.get("price_high")
+            txt = f"🔥 {name} 청약 {se.month}월 {se.day}일 마감 {dday(y['sub_end'], today)} — 균등 증거금 {price * 10 // 2:,}원부터"
+        else:
+            ld = _d(y["listing_date"])
+            txt = f"🚀 {name} {ld.month}월 {ld.day}일 상장 {dday(y['listing_date'], today)} — 시초가 시나리오 정리"
+        cards.append(f'<a href="/g/{y["corp_code"]}.html" style="display:block;background:#FFF1E0;color:#9A4A00;font-size:17px;font-weight:800;padding:16px 14px;border-radius:14px;text-decoration:none;border:2px solid #FF6A00;margin:0 0 10px">{txt}</a>')
+        codes.append(y["corp_code"])
+    html = ("<h2 style='font-size:18px;margin:24px 0 10px'>다른 종목도 지금 결정할 것들</h2>"
+            + "".join(cards))
+    return html, codes
+
+def decision_page(x, today, kind, tips, img="", items=None):
     name = esc(x["corp_name"])
     price = x.get("price_final") or x.get("price_high")
     blocks, title_bits, hook = [], [], ""
@@ -633,12 +724,16 @@ def decision_page(x, today, kind, tips, img=""):
         t = tips[sum(ord(c) for c in x["corp_code"]) % len(tips)]
         tip_link = (f"<p style='margin:20px 0 0'><a href='/tip/{esc(t['slug'])}.html' style='color:#123a6d;font-weight:700'>"
                     f"💡 같이 읽으면 좋은 주식 꿀팁 — {esc(t['title'])} →</a></p>")
+    dcards, dcodes = decision_cards(x, items, today)
+    dhot, _dhot_code = hot_banner(x, items, today, exclude=set(dcodes))
     body = f"""<h1>{name} — {' · '.join(title_bits)}</h1>
 {ad("detail-top")}
 {''.join(blocks)}
 {action_btns(x)}
 <p style='margin:14px 0 0'><a href="/i/{x['corp_code']}.html" style='color:#123a6d;font-weight:700'>{name} 공모주 상세 정보 보기 →</a></p>
 {tip_link}
+{dcards}
+{dhot}
 <p class="src">출처: <a href="{esc(x['dart_url'])}" rel="nofollow">DART 공시 원문</a> ({esc(x['rcept_dt'])} 접수) · 이 글은 정보 정리이며 투자 권유가 아닙니다.</p>
 {ad("detail-bottom")}"""
     _ogt = f"{name} 청약 마감 확인하기" if "deadline" in kind else f"{name} 상장일 확인하기"
@@ -796,8 +891,8 @@ def main():
     default_img = f"{SITE_URL}/cards/default.png" if _card_img(os.path.join(dist, "cards", "default.png"), "공모주 나침반", "청약 일정 한눈에", "공모가·수요예측 점수까지 정리") else ""
     cards = "\n".join(card(x, today) for x in items)
     home_banner = ('<div style="display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 20px">'
-                   '<a href="/calendar.html" style="flex:1 1 240px;display:block;text-align:center;background:#123a6d;color:#fff;font-size:19px;font-weight:800;padding:18px 14px;border-radius:14px;text-decoration:none">📅 공모주 일정 캘린더</a>'
-                   '<a href="/calculator.html" style="flex:1 1 240px;display:block;text-align:center;background:#eef3fa;color:#123a6d;font-size:19px;font-weight:800;padding:18px 14px;border-radius:14px;text-decoration:none;border:2px solid #123a6d">🧮 공모주 증거금 계산기</a></div>')
+                   '<a href="/calendar.html" style="flex:1 1 240px;display:block;text-align:center;background:#FF6A00;color:#fff;font-size:19px;font-weight:800;padding:18px 14px;border-radius:14px;text-decoration:none;box-shadow:0 4px 14px rgba(255,106,0,.45)">📅 공모주 일정 캘린더</a>'
+                   '<a href="/calculator.html" style="flex:1 1 240px;display:block;text-align:center;background:#FFF7EF;color:#D35400;font-size:19px;font-weight:800;padding:18px 14px;border-radius:14px;text-decoration:none;border:2px solid #FF6A00">🧮 공모주 증거금 계산기</a></div>')
     home = head("공모주 나침반 | 공모주 청약 일정·공모가·수요예측",
                 "다가오는 공모주 청약 일정과 공모가, 수요예측 결과를 DART 공시 기준으로 정리합니다.",
                 SITE_URL + "/", img=default_img, og_title="공모주 청약 일정 확인하기") + home_banner + decision_section(items, today) + home_stock_section(events, today) + f"<h1>공모주 청약 일정</h1><p class='upd'>업데이트 {esc(data['updated'][:16].replace('T', ' '))} · {len(items)}개 종목</p><div class='grid'>{cards}</div>" + tip_section(tips, today) + FOOT
@@ -840,11 +935,11 @@ def main():
         kind = decision_kind(x, today)
         if not kind: continue
         gimg = f"{SITE_URL}/cards/g{x['corp_code']}.png" if _card_img(os.path.join(dist, "cards", "g" + x["corp_code"] + ".png"), x["corp_name"], "지금 결정할 숫자", " · ".join(b for b in [f"청약 {mdd(x['sub_end'])} 마감" if "deadline" in kind else "", f"상장 {mdd(x['listing_date'])}" if "listing" in kind else ""] if b)) else ""
-        open(os.path.join(dist, "g", x["corp_code"] + ".html"), "w", encoding="utf-8").write(decision_page(x, today, kind, tips, gimg))
+        open(os.path.join(dist, "g", x["corp_code"] + ".html"), "w", encoding="utf-8").write(decision_page(x, today, kind, tips, gimg, items))
         g_made.append(x["corp_code"])
     for x in items:
         cimg = f"{SITE_URL}/cards/{x['corp_code']}.png" if og_card(os.path.join(dist, "cards", x["corp_code"] + ".png"), x, today) else ""
-        open(os.path.join(dist, "i", x["corp_code"] + ".html"), "w", encoding="utf-8").write(detail(x, today, cimg))
+        open(os.path.join(dist, "i", x["corp_code"] + ".html"), "w", encoding="utf-8").write(detail(x, today, cimg, items))
         if x.get("sub_start"):
             open(os.path.join(dist, "i", x["corp_code"] + ".ics"), "w", encoding="utf-8", newline="").write(ics_file(x))
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
