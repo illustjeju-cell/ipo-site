@@ -1,63 +1,47 @@
 {
- "date": "2026-12-02",
- "collected_at": "2026-12-03T07:57+09:00",
- "scanned": 4327,
+ "date": "2026-12-04",
+ "collected_at": "2026-12-04T11:06+09:00",
+ "scanned": 4328,
  "upper": [
   {
-   "name": "카페24",
-   "code": "042000",
+   "name": "신성델타테크",
+   "code": "065350",
    "market": "KOSDAQ",
-   "close": 18100,
-   "ratio": 29.94,
-   "value": 21116
+   "close": 42500,
+   "ratio": 29.97,
+   "value": 43327
   },
   {
-   "name": "애니플러스",
-   "code": "310200",
+   "name": "비츠로시스",
+   "code": "054220",
    "market": "KOSDAQ",
-   "close": 2730,
-   "ratio": 30.0,
-   "value": 19792
+   "close": 955,
+   "ratio": 29.93,
+   "value": 2676
   },
   {
-   "name": "선도전기",
-   "code": "007610",
-   "market": "KOSPI",
-   "close": 4095,
-   "ratio": 30.0,
-   "value": 14355
-  },
-  {
-   "name": "모비스",
-   "code": "250060",
+   "name": "파인텍",
+   "code": "131760",
    "market": "KOSDAQ",
-   "close": 3215,
-   "ratio": 29.9,
-   "value": 8828
+   "close": 1474,
+   "ratio": 29.98,
+   "value": 1391
   },
   {
-   "name": "대원전선우",
-   "code": "006345",
-   "market": "KOSPI",
-   "close": 9760,
-   "ratio": 29.96,
-   "value": 2454
-  },
-  {
-   "name": "케이지에이",
-   "code": "455180",
+   "name": "라닉스",
+   "code": "317120",
    "market": "KOSDAQ",
-   "close": 1066,
-   "ratio": 30.0,
-   "value": 1243
+   "close": 1738,
+   "ratio": 29.99,
+   "value": 1286
   },
   {
-   "name": "석경에이티",
-   "code": "357550",
+   "name": "퀀텀레일",
+   "code": "070300",
    "market": "KOSDAQ",
-   "close": 38350,
-   "ratio": 30.0,
-   "value": 485
+   "close": 439,
+   "ratio": 29.88,
+   "value": 315
   }
  ],
  "lower": []
