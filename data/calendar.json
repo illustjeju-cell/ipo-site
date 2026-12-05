@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-04T14:04:40",
+ "updated": "2026-12-05T09:14:30",
  "meta": {
   "parser_ver": 3,
-  "window": "20261120~20261204",
+  "window": "20261121~20261205",
   "types": {
    "B": {
-    "total": 418,
-    "fetched": 418,
+    "total": 396,
+    "fetched": 396,
     "hits": {}
    },
    "E": {
-    "total": 226,
-    "fetched": 226,
+    "total": 215,
+    "fetched": 215,
     "hits": {
-     "meeting": 92
+     "meeting": 86
     }
    },
    "I": {
-    "total": 1946,
-    "fetched": 1946,
+    "total": 1778,
+    "fetched": 1778,
     "hits": {
-     "meeting": 109,
+     "meeting": 103,
      "dividend": 9,
      "earnings": 13
     }
