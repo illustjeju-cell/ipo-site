@@ -1,87 +1,39 @@
 {
- "date": "2026-12-07",
- "collected_at": "2026-12-07T19:04+09:00",
- "scanned": 4328,
+ "date": "2026-12-08",
+ "collected_at": "2026-12-08T12:08+09:00",
+ "scanned": 4329,
  "upper": [
   {
-   "name": "지니언스",
-   "code": "263860",
+   "name": "빅웨이브로보틱스",
+   "code": "0035S0",
    "market": "KOSDAQ",
-   "close": 70700,
-   "ratio": 29.96,
-   "value": 387903
-  },
-  {
-   "name": "한국정보인증",
-   "code": "053300",
-   "market": "KOSDAQ",
-   "close": 10940,
-   "ratio": 29.93,
-   "value": 285758
-  },
-  {
-   "name": "아톤",
-   "code": "158430",
-   "market": "KOSDAQ",
-   "close": 9170,
-   "ratio": 29.89,
-   "value": 241410
-  },
-  {
-   "name": "한국전자인증",
-   "code": "041460",
-   "market": "KOSDAQ",
-   "close": 4810,
-   "ratio": 30.0,
-   "value": 115136
-  },
-  {
-   "name": "윈스테크넷",
-   "code": "136540",
-   "market": "KOSDAQ",
-   "close": 17380,
-   "ratio": 29.99,
-   "value": 52193
-  },
-  {
-   "name": "이글루",
-   "code": "067920",
-   "market": "KOSDAQ",
-   "close": 9680,
-   "ratio": 29.93,
-   "value": 35207
-  },
-  {
-   "name": "파이오링크",
-   "code": "170790",
-   "market": "KOSDAQ",
-   "close": 16640,
-   "ratio": 30.0,
-   "value": 26147
-  },
-  {
-   "name": "아우토크립트",
-   "code": "331740",
-   "market": "KOSDAQ",
-   "close": 7700,
-   "ratio": 29.85,
-   "value": 6275
-  },
-  {
-   "name": "휴네시온",
-   "code": "290270",
-   "market": "KOSDAQ",
-   "close": 3325,
-   "ratio": 29.88,
-   "value": 5220
+   "close": 24600,
+   "ratio": 29.95,
+   "value": 48827
   },
   {
    "name": "인스피언",
    "code": "465480",
    "market": "KOSDAQ",
-   "close": 4825,
-   "ratio": 29.88,
-   "value": 967
+   "close": 6270,
+   "ratio": 29.95,
+   "value": 6633
+  },
+  {
+   "name": "버넥트",
+   "code": "438700",
+   "market": "KOSDAQ",
+   "close": 1331,
+   "ratio": 29.98,
+   "value": 692
+  },
+  {
+   "name": "코난테크놀로지",
+   "code": "402030",
+   "market": "KOSDAQ",
+   "close": 15010,
+   "ratio": 29.96,
+   "value": 215
   }
  ],
  "lower": [
@@ -89,9 +41,9 @@
    "name": "코오롱티슈진",
    "code": "950160",
    "market": "KOSDAQ",
-   "close": 8880,
-   "ratio": -29.97,
-   "value": 26778
+   "close": 8730,
+   "ratio": -29.94,
+   "value": 2744
   }
  ]
 }
