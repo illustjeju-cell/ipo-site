@@ -1,47 +1,31 @@
 {
- "date": "2026-12-10",
- "collected_at": "2026-12-11T06:03+09:00",
- "scanned": 4328,
+ "date": "2026-12-11",
+ "collected_at": "2026-12-12T01:34+09:00",
+ "scanned": 4327,
  "upper": [
   {
-   "name": "코오롱티슈진",
-   "code": "950160",
+   "name": "브릴스",
+   "code": "468670",
    "market": "KOSDAQ",
-   "close": 13260,
+   "close": 16790,
+   "ratio": 29.95,
+   "value": 69079
+  },
+  {
+   "name": "인텔리빅스",
+   "code": "420610",
+   "market": "KOSDAQ",
+   "close": 10280,
+   "ratio": 29.96,
+   "value": 23979
+  },
+  {
+   "name": "이스트에이드",
+   "code": "239340",
+   "market": "KOSDAQ",
+   "close": 3250,
    "ratio": 30.0,
-   "value": 148347
-  },
-  {
-   "name": "화신정공",
-   "code": "126640",
-   "market": "KOSDAQ",
-   "close": 3450,
-   "ratio": 29.94,
-   "value": 23762
-  },
-  {
-   "name": "크라우드웍스",
-   "code": "355390",
-   "market": "KOSDAQ",
-   "close": 760,
-   "ratio": 29.91,
-   "value": 6604
-  },
-  {
-   "name": "자이언트스텝",
-   "code": "289220",
-   "market": "KOSDAQ",
-   "close": 1994,
-   "ratio": 29.99,
-   "value": 6196
-  },
-  {
-   "name": "손오공",
-   "code": "066910",
-   "market": "KOSDAQ",
-   "close": 1697,
-   "ratio": 29.94,
-   "value": 944
+   "value": 990
   }
  ],
  "lower": []
