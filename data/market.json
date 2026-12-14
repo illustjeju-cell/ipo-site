@@ -1,31 +1,63 @@
 {
- "date": "2026-12-11",
- "collected_at": "2026-12-13T23:34+09:00",
- "scanned": 4327,
+ "date": "2026-12-14",
+ "collected_at": "2026-12-15T00:56+09:00",
+ "scanned": 4328,
  "upper": [
   {
-   "name": "브릴스",
-   "code": "468670",
+   "name": "엔키화이트햇",
+   "code": "0091L0",
    "market": "KOSDAQ",
-   "close": 16790,
-   "ratio": 29.95,
-   "value": 69079
-  },
-  {
-   "name": "인텔리빅스",
-   "code": "420610",
-   "market": "KOSDAQ",
-   "close": 10280,
-   "ratio": 29.96,
-   "value": 23979
-  },
-  {
-   "name": "이스트에이드",
-   "code": "239340",
-   "market": "KOSDAQ",
-   "close": 3250,
+   "close": 72800,
    "ratio": 30.0,
-   "value": 990
+   "value": 398788
+  },
+  {
+   "name": "샌즈랩",
+   "code": "411080",
+   "market": "KOSDAQ",
+   "close": 10060,
+   "ratio": 29.97,
+   "value": 80445
+  },
+  {
+   "name": "휴네시온",
+   "code": "290270",
+   "market": "KOSDAQ",
+   "close": 5460,
+   "ratio": 30.0,
+   "value": 17827
+  },
+  {
+   "name": "E8",
+   "code": "418620",
+   "market": "KOSDAQ",
+   "close": 1791,
+   "ratio": 29.97,
+   "value": 2075
+  },
+  {
+   "name": "유수홀딩스",
+   "code": "000700",
+   "market": "KOSPI",
+   "close": 8190,
+   "ratio": 30.0,
+   "value": 916
+  },
+  {
+   "name": "에이전트AI",
+   "code": "060900",
+   "market": "KOSDAQ",
+   "close": 2775,
+   "ratio": 29.98,
+   "value": 650
+  },
+  {
+   "name": "아이오케이이엔엠",
+   "code": "078860",
+   "market": "KOSDAQ",
+   "close": 3905,
+   "ratio": 29.95,
+   "value": 608
   }
  ],
  "lower": []
