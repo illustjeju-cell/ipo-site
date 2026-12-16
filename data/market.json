@@ -1,47 +1,79 @@
 {
- "date": "2026-12-15",
- "collected_at": "2026-12-16T05:34+09:00",
- "scanned": 4332,
+ "date": "2026-12-16",
+ "collected_at": "2026-12-16T21:44+09:00",
+ "scanned": 4334,
  "upper": [
   {
-   "name": "쿠콘",
-   "code": "294570",
+   "name": "영광와이케이엠씨",
+   "code": "345290",
    "market": "KOSDAQ",
-   "close": 35350,
-   "ratio": 29.96,
-   "value": 88046
+   "close": 9510,
+   "ratio": 29.92,
+   "value": 106689
   },
   {
-   "name": "더즌",
-   "code": "462860",
-   "market": "KOSDAQ",
-   "close": 2910,
-   "ratio": 29.91,
-   "value": 42449
-  },
-  {
-   "name": "웹케시",
-   "code": "053580",
-   "market": "KOSDAQ",
-   "close": 8460,
-   "ratio": 29.95,
-   "value": 20390
-  },
-  {
-   "name": "네오사피엔스",
-   "code": "0161M0",
-   "market": "KOSDAQ",
-   "close": 6560,
-   "ratio": 29.9,
-   "value": 2960
-  },
-  {
-   "name": "유수홀딩스",
-   "code": "000700",
+   "name": "KBI동양철관",
+   "code": "008970",
    "market": "KOSPI",
-   "close": 10640,
-   "ratio": 29.91,
-   "value": 411
+   "close": 1461,
+   "ratio": 29.98,
+   "value": 72032
+  },
+  {
+   "name": "넥스트칩",
+   "code": "396270",
+   "market": "KOSDAQ",
+   "close": 1937,
+   "ratio": 30.0,
+   "value": 12421
+  },
+  {
+   "name": "유라클",
+   "code": "088340",
+   "market": "KOSDAQ",
+   "close": 7810,
+   "ratio": 29.95,
+   "value": 10003
+  },
+  {
+   "name": "퓨런티어",
+   "code": "370090",
+   "market": "KOSDAQ",
+   "close": 6070,
+   "ratio": 29.98,
+   "value": 8327
+  },
+  {
+   "name": "코츠테크놀로지",
+   "code": "448710",
+   "market": "KOSDAQ",
+   "close": 11570,
+   "ratio": 30.0,
+   "value": 5331
+  },
+  {
+   "name": "스마트레이더시스템",
+   "code": "424960",
+   "market": "KOSDAQ",
+   "close": 3705,
+   "ratio": 30.0,
+   "value": 1164
+  },
+  {
+   "name": "루멘스바이오스",
+   "code": "038060",
+   "market": "KOSDAQ",
+   "close": 4695,
+   "ratio": 29.88,
+   "value": 967
+  },
+  {
+   "name": "깨끗한나라우",
+   "code": "004545",
+   "market": "KOSPI",
+   "close": 8330,
+   "ratio": 29.95,
+   "value": 416
   }
  ],
  "lower": []
