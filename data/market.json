@@ -1,8 +1,16 @@
 {
  "date": "2026-12-17",
- "collected_at": "2026-12-17T16:26+09:00",
+ "collected_at": "2026-12-18T01:05+09:00",
  "scanned": 4334,
  "upper": [
+  {
+   "name": "안랩",
+   "code": "053800",
+   "market": "KOSDAQ",
+   "close": 318500,
+   "ratio": 30.0,
+   "value": 399916
+  },
   {
    "name": "뉴온",
    "code": "123840",
