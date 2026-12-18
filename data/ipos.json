@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:55:34",
+ "updated": "2026-12-18T06:46:20",
  "items": [
   {
    "corp_code": "00116426",
@@ -1623,11 +1623,12 @@
    "corp_code": "00615723",
    "corp_name": "MSDI",
    "stage": "예정",
-   "rcept_no": "20261216000209",
-   "rcept_dt": "20261216",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000209",
-   "filings": 9,
+   "rcept_no": "20261218000270",
+   "rcept_dt": "20261218",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000270",
+   "filings": 10,
    "filings_nm": [
+    "[기재정정]소액공모공시서류(지분증권)",
     "[기재정정]소액공모공시서류(지분증권)",
     "[기재정정]소액공모공시서류(지분증권)",
     "[기재정정]소액공모공시서류(지분증권)",
@@ -1905,7 +1906,7 @@
    "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000342",
    "filings": 2,
    "filings_nm": [
-    "[정정제출요구]증권신고서(지분증권)",
+    "증권신고서(지분증권)",
     "[첨부정정]증권신고서(지분증권)"
    ],
    "error": "BadZipFile: File is not a zip file"

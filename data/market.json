@@ -1,31 +1,47 @@
 {
- "date": "2026-12-17",
- "collected_at": "2026-12-18T01:05+09:00",
- "scanned": 4334,
+ "date": "2026-12-18",
+ "collected_at": "2026-12-18T15:52+09:00",
+ "scanned": 4335,
  "upper": [
   {
-   "name": "안랩",
-   "code": "053800",
+   "name": "페스카로",
+   "code": "0015S0",
    "market": "KOSDAQ",
-   "close": 318500,
-   "ratio": 30.0,
-   "value": 399916
+   "close": 10550,
+   "ratio": 29.93,
+   "value": 46620
   },
   {
-   "name": "뉴온",
-   "code": "123840",
+   "name": "엠비디",
+   "code": "498150",
    "market": "KOSDAQ",
-   "close": 1521,
+   "close": 4745,
    "ratio": 30.0,
-   "value": 390
+   "value": 8897
+  },
+  {
+   "name": "풍원정밀",
+   "code": "371950",
+   "market": "KOSDAQ",
+   "close": 3910,
+   "ratio": 29.9,
+   "value": 3711
+  },
+  {
+   "name": "아이엠비디엑스",
+   "code": "461030",
+   "market": "KOSDAQ",
+   "close": 2740,
+   "ratio": 29.86,
+   "value": 1221
   },
   {
    "name": "대호특수강우",
    "code": "021045",
    "market": "KOSDAQ",
-   "close": 3380,
-   "ratio": 30.0,
-   "value": 36
+   "close": 4390,
+   "ratio": 29.88,
+   "value": 461
   }
  ],
  "lower": []
