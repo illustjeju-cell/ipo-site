@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "collected_at": "2026-12-18T15:52+09:00",
+ "collected_at": "2026-12-19T00:55+09:00",
  "scanned": 4335,
  "upper": [
   {
@@ -9,7 +9,7 @@
    "market": "KOSDAQ",
    "close": 10550,
    "ratio": 29.93,
-   "value": 46620
+   "value": 46983
   },
   {
    "name": "엠비디",
@@ -17,7 +17,7 @@
    "market": "KOSDAQ",
    "close": 4745,
    "ratio": 30.0,
-   "value": 8897
+   "value": 8944
   },
   {
    "name": "풍원정밀",
@@ -25,7 +25,7 @@
    "market": "KOSDAQ",
    "close": 3910,
    "ratio": 29.9,
-   "value": 3711
+   "value": 3717
   },
   {
    "name": "아이엠비디엑스",
@@ -33,7 +33,7 @@
    "market": "KOSDAQ",
    "close": 2740,
    "ratio": 29.86,
-   "value": 1221
+   "value": 1222
   },
   {
    "name": "대호특수강우",
