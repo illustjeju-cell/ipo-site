@@ -1,47 +1,95 @@
 {
- "date": "2026-12-18",
- "collected_at": "2026-12-21T00:21+09:00",
+ "date": "2026-12-21",
+ "collected_at": "2026-12-21T16:25+09:00",
  "scanned": 4335,
  "upper": [
   {
-   "name": "페스카로",
-   "code": "0015S0",
+   "name": "지씨지놈",
+   "code": "340450",
    "market": "KOSDAQ",
-   "close": 10550,
-   "ratio": 29.93,
-   "value": 46983
+   "close": 15140,
+   "ratio": 29.96,
+   "value": 84190
   },
   {
-   "name": "엠비디",
-   "code": "498150",
+   "name": "마크로젠",
+   "code": "038290",
    "market": "KOSDAQ",
-   "close": 4745,
+   "close": 18990,
+   "ratio": 29.98,
+   "value": 27927
+  },
+  {
+   "name": "토모큐브",
+   "code": "475960",
+   "market": "KOSDAQ",
+   "close": 41600,
    "ratio": 30.0,
-   "value": 8944
+   "value": 22101
   },
   {
-   "name": "풍원정밀",
-   "code": "371950",
+   "name": "큐리오시스",
+   "code": "494120",
    "market": "KOSDAQ",
-   "close": 3910,
-   "ratio": 29.9,
-   "value": 3717
+   "close": 26250,
+   "ratio": 29.95,
+   "value": 21442
+  },
+  {
+   "name": "지니너스",
+   "code": "389030",
+   "market": "KOSDAQ",
+   "close": 2805,
+   "ratio": 29.86,
+   "value": 9457
+  },
+  {
+   "name": "엠로",
+   "code": "058970",
+   "market": "KOSDAQ",
+   "close": 17990,
+   "ratio": 29.99,
+   "value": 5215
+  },
+  {
+   "name": "소마젠",
+   "code": "950200",
+   "market": "KOSDAQ",
+   "close": 3415,
+   "ratio": 29.85,
+   "value": 4317
   },
   {
    "name": "아이엠비디엑스",
    "code": "461030",
    "market": "KOSDAQ",
-   "close": 2740,
-   "ratio": 29.86,
-   "value": 1222
+   "close": 3560,
+   "ratio": 29.93,
+   "value": 3387
   },
   {
-   "name": "대호특수강우",
-   "code": "021045",
+   "name": "윈팩",
+   "code": "097800",
    "market": "KOSDAQ",
-   "close": 4390,
-   "ratio": 29.88,
-   "value": 461
+   "close": 2340,
+   "ratio": 30.0,
+   "value": 3091
+  },
+  {
+   "name": "온타이드",
+   "code": "005320",
+   "market": "KOSPI",
+   "close": 1215,
+   "ratio": 29.95,
+   "value": 204
+  },
+  {
+   "name": "일양약품우",
+   "code": "007575",
+   "market": "KOSPI",
+   "close": 8110,
+   "ratio": 29.97,
+   "value": 153
   }
  ],
  "lower": []
