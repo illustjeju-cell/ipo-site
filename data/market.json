@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "collected_at": "2026-12-22T16:44+09:00",
+ "collected_at": "2026-12-23T02:05+09:00",
  "scanned": 4343,
  "upper": [
   {
@@ -9,7 +9,7 @@
    "market": "KOSDAQ",
    "close": 13530,
    "ratio": 29.97,
-   "value": 141796
+   "value": 142037
   },
   {
    "name": "퀀텀레일",
@@ -25,7 +25,7 @@
    "market": "KOSDAQ",
    "close": 3500,
    "ratio": 29.87,
-   "value": 2628
+   "value": 2629
   },
   {
    "name": "크레오에스지",
@@ -33,7 +33,7 @@
    "market": "KOSDAQ",
    "close": 2590,
    "ratio": 29.95,
-   "value": 2321
+   "value": 2328
   },
   {
    "name": "비트맥스",
@@ -46,12 +46,28 @@
  ],
  "lower": [
   {
+   "name": "다비오",
+   "code": "0012G0",
+   "market": "KOSDAQ",
+   "close": 16300,
+   "ratio": -29.89,
+   "value": 146984
+  },
+  {
+   "name": "인터엑스",
+   "code": "480200",
+   "market": "KOSDAQ",
+   "close": 8880,
+   "ratio": -29.97,
+   "value": 114018
+  },
+  {
    "name": "디티앤씨알오",
    "code": "383930",
    "market": "KOSDAQ",
    "close": 1460,
    "ratio": -29.98,
-   "value": 4325
+   "value": 4339
   }
  ]
 }
