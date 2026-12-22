@@ -1,128 +1,57 @@
 {
- "date": "2026-12-21",
- "collected_at": "2026-12-22T04:18+09:00",
- "scanned": 4335,
+ "date": "2026-12-22",
+ "collected_at": "2026-12-22T16:44+09:00",
+ "scanned": 4343,
  "upper": [
   {
-   "name": "지씨지놈",
-   "code": "340450",
+   "name": "AP위성",
+   "code": "211270",
    "market": "KOSDAQ",
-   "close": 15140,
-   "ratio": 29.96,
-   "value": 84377
-  },
-  {
-   "name": "마크로젠",
-   "code": "038290",
-   "market": "KOSDAQ",
-   "close": 18990,
-   "ratio": 29.98,
-   "value": 27985
-  },
-  {
-   "name": "큐리옥스바이오시스템즈",
-   "code": "445680",
-   "market": "KOSDAQ",
-   "close": 55800,
-   "ratio": 29.92,
-   "value": 27407
-  },
-  {
-   "name": "토모큐브",
-   "code": "475960",
-   "market": "KOSDAQ",
-   "close": 41600,
-   "ratio": 30.0,
-   "value": 22469
-  },
-  {
-   "name": "큐리오시스",
-   "code": "494120",
-   "market": "KOSDAQ",
-   "close": 26250,
-   "ratio": 29.95,
-   "value": 21445
-  },
-  {
-   "name": "지니너스",
-   "code": "389030",
-   "market": "KOSDAQ",
-   "close": 2805,
-   "ratio": 29.86,
-   "value": 9508
-  },
-  {
-   "name": "신풍",
-   "code": "002870",
-   "market": "KOSPI",
-   "close": 1272,
-   "ratio": 29.93,
-   "value": 5752
-  },
-  {
-   "name": "엠로",
-   "code": "058970",
-   "market": "KOSDAQ",
-   "close": 17990,
-   "ratio": 29.99,
-   "value": 5215
-  },
-  {
-   "name": "소마젠",
-   "code": "950200",
-   "market": "KOSDAQ",
-   "close": 3415,
-   "ratio": 29.85,
-   "value": 4342
-  },
-  {
-   "name": "윈팩",
-   "code": "097800",
-   "market": "KOSDAQ",
-   "close": 2340,
-   "ratio": 30.0,
-   "value": 3422
-  },
-  {
-   "name": "아이엠비디엑스",
-   "code": "461030",
-   "market": "KOSDAQ",
-   "close": 3560,
-   "ratio": 29.93,
-   "value": 3393
-  },
-  {
-   "name": "온코크로스",
-   "code": "382150",
-   "market": "KOSDAQ",
-   "close": 4795,
-   "ratio": 29.95,
-   "value": 3240
-  },
-  {
-   "name": "피엠티",
-   "code": "147760",
-   "market": "KOSDAQ",
-   "close": 3060,
-   "ratio": 29.94,
-   "value": 1508
-  },
-  {
-   "name": "온타이드",
-   "code": "005320",
-   "market": "KOSPI",
-   "close": 1215,
-   "ratio": 29.95,
-   "value": 204
-  },
-  {
-   "name": "일양약품우",
-   "code": "007575",
-   "market": "KOSPI",
-   "close": 8110,
+   "close": 13530,
    "ratio": 29.97,
-   "value": 153
+   "value": 141796
+  },
+  {
+   "name": "퀀텀레일",
+   "code": "070300",
+   "market": "KOSDAQ",
+   "close": 348,
+   "ratio": 29.85,
+   "value": 3529
+  },
+  {
+   "name": "디에스케이",
+   "code": "109740",
+   "market": "KOSDAQ",
+   "close": 3500,
+   "ratio": 29.87,
+   "value": 2628
+  },
+  {
+   "name": "크레오에스지",
+   "code": "040350",
+   "market": "KOSDAQ",
+   "close": 2590,
+   "ratio": 29.95,
+   "value": 2321
+  },
+  {
+   "name": "비트맥스",
+   "code": "377030",
+   "market": "KOSDAQ",
+   "close": 1214,
+   "ratio": 29.98,
+   "value": 339
   }
  ],
- "lower": []
+ "lower": [
+  {
+   "name": "디티앤씨알오",
+   "code": "383930",
+   "market": "KOSDAQ",
+   "close": 1460,
+   "ratio": -29.98,
+   "value": 4325
+  }
+ ]
 }
