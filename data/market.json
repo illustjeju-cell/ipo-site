@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "collected_at": "2026-12-23T16:24+09:00",
+ "collected_at": "2026-12-24T01:53+09:00",
  "scanned": 4344,
  "upper": [
   {
@@ -9,7 +9,15 @@
    "market": "KOSDAQ",
    "close": 11770,
    "ratio": 29.91,
-   "value": 210734
+   "value": 210876
+  },
+  {
+   "name": "유니온",
+   "code": "000910",
+   "market": "KOSPI",
+   "close": 3630,
+   "ratio": 29.87,
+   "value": 20093
   },
   {
    "name": "엑시온그룹",
@@ -25,7 +33,7 @@
    "market": "KOSDAQ",
    "close": 4150,
    "ratio": 29.89,
-   "value": 2942
+   "value": 2950
   },
   {
    "name": "유니온머티리얼",
@@ -44,5 +52,14 @@
    "value": 171
   }
  ],
- "lower": []
+ "lower": [
+  {
+   "name": "더블유씨피",
+   "code": "393890",
+   "market": "KOSDAQ",
+   "close": 4290,
+   "ratio": -29.9,
+   "value": 13062
+  }
+ ]
 }
