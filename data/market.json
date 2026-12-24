@@ -1,65 +1,16 @@
 {
- "date": "2026-12-23",
- "collected_at": "2026-12-24T01:53+09:00",
- "scanned": 4344,
+ "date": "2026-12-24",
+ "collected_at": "2026-12-24T16:35+09:00",
+ "scanned": 4345,
  "upper": [
   {
-   "name": "인터엑스",
-   "code": "480200",
+   "name": "파이온엑스",
+   "code": "900100",
    "market": "KOSDAQ",
-   "close": 11770,
-   "ratio": 29.91,
-   "value": 210876
-  },
-  {
-   "name": "유니온",
-   "code": "000910",
-   "market": "KOSPI",
-   "close": 3630,
-   "ratio": 29.87,
-   "value": 20093
-  },
-  {
-   "name": "엑시온그룹",
-   "code": "069920",
-   "market": "KOSDAQ",
-   "close": 1073,
-   "ratio": 29.9,
-   "value": 3257
-  },
-  {
-   "name": "뱅크웨어글로벌",
-   "code": "199480",
-   "market": "KOSDAQ",
-   "close": 4150,
-   "ratio": 29.89,
-   "value": 2950
-  },
-  {
-   "name": "유니온머티리얼",
-   "code": "047400",
-   "market": "KOSPI",
-   "close": 4225,
+   "close": 1131,
    "ratio": 30.0,
-   "value": 1377
-  },
-  {
-   "name": "비트맥스",
-   "code": "377030",
-   "market": "KOSDAQ",
-   "close": 1578,
-   "ratio": 29.98,
-   "value": 171
+   "value": 298
   }
  ],
- "lower": [
-  {
-   "name": "더블유씨피",
-   "code": "393890",
-   "market": "KOSDAQ",
-   "close": 4290,
-   "ratio": -29.9,
-   "value": 13062
-  }
- ]
+ "lower": []
 }
