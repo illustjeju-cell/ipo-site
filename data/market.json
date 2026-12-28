@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "collected_at": "2026-12-28T17:28+09:00",
+ "collected_at": "2026-12-29T05:12+09:00",
  "scanned": 4345,
  "upper": [
   {
@@ -9,7 +9,7 @@
    "market": "KOSDAQ",
    "close": 29700,
    "ratio": 29.98,
-   "value": 237126
+   "value": 237253
   },
   {
    "name": "바이오톡스텍",
@@ -17,7 +17,7 @@
    "market": "KOSDAQ",
    "close": 4235,
    "ratio": 29.91,
-   "value": 8613
+   "value": 8750
   },
   {
    "name": "유니온머티리얼",
