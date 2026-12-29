@@ -1,39 +1,55 @@
 {
- "date": "2026-12-28",
- "collected_at": "2026-12-29T05:12+09:00",
+ "date": "2026-12-29",
+ "collected_at": "2026-12-29T17:29+09:00",
  "scanned": 4345,
  "upper": [
   {
    "name": "제논",
    "code": "0158J0",
    "market": "KOSDAQ",
-   "close": 29700,
-   "ratio": 29.98,
-   "value": 237253
+   "close": 38600,
+   "ratio": 29.97,
+   "value": 591919
   },
   {
-   "name": "바이오톡스텍",
-   "code": "086040",
+   "name": "서진시스템",
+   "code": "178320",
    "market": "KOSDAQ",
-   "close": 4235,
-   "ratio": 29.91,
-   "value": 8750
+   "close": 35150,
+   "ratio": 29.94,
+   "value": 235272
   },
   {
-   "name": "유니온머티리얼",
-   "code": "047400",
-   "market": "KOSPI",
-   "close": 4625,
-   "ratio": 29.92,
-   "value": 1835
-  },
-  {
-   "name": "한국첨단솔루션",
-   "code": "223310",
+   "name": "뉴온",
+   "code": "123840",
    "market": "KOSDAQ",
-   "close": 2740,
-   "ratio": 29.86,
-   "value": 1582
+   "close": 2745,
+   "ratio": 29.79,
+   "value": 3741
+  },
+  {
+   "name": "파라택시스이더리움",
+   "code": "290560",
+   "market": "KOSDAQ",
+   "close": 2915,
+   "ratio": 29.84,
+   "value": 3217
+  },
+  {
+   "name": "삼진엘앤디",
+   "code": "054090",
+   "market": "KOSDAQ",
+   "close": 691,
+   "ratio": 29.89,
+   "value": 100
+  },
+  {
+   "name": "플라즈맵",
+   "code": "405000",
+   "market": "KOSDAQ",
+   "close": 2865,
+   "ratio": 29.93,
+   "value": 90
   }
  ],
  "lower": []
