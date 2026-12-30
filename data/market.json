@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "collected_at": "2026-12-30T17:07+09:00",
+ "collected_at": "2026-12-31T02:10+09:00",
  "scanned": 4345,
  "upper": [
   {
@@ -9,7 +9,7 @@
    "market": "KOSDAQ",
    "close": 10490,
    "ratio": 29.99,
-   "value": 41924
+   "value": 41931
   },
   {
    "name": "소마젠",
@@ -25,7 +25,7 @@
    "market": "KOSDAQ",
    "close": 11490,
    "ratio": 29.98,
-   "value": 25260
+   "value": 25295
   },
   {
    "name": "뷰노",
@@ -33,7 +33,7 @@
    "market": "KOSDAQ",
    "close": 10380,
    "ratio": 29.91,
-   "value": 10613
+   "value": 10627
   },
   {
    "name": "뉴온",
@@ -49,7 +49,7 @@
    "market": "KOSDAQ",
    "close": 3785,
    "ratio": 29.85,
-   "value": 2749
+   "value": 2797
   },
   {
    "name": "제이케이시냅스",
