@@ -1,55 +1,71 @@
 {
- "date": "2026-12-29",
- "collected_at": "2026-12-30T02:26+09:00",
+ "date": "2026-12-30",
+ "collected_at": "2026-12-30T17:07+09:00",
  "scanned": 4345,
  "upper": [
   {
-   "name": "제논",
-   "code": "0158J0",
+   "name": "강원에너지",
+   "code": "114190",
    "market": "KOSDAQ",
-   "close": 38600,
-   "ratio": 29.97,
-   "value": 592040
+   "close": 10490,
+   "ratio": 29.99,
+   "value": 41924
   },
   {
-   "name": "서진시스템",
-   "code": "178320",
+   "name": "소마젠",
+   "code": "950200",
    "market": "KOSDAQ",
-   "close": 35150,
-   "ratio": 29.94,
-   "value": 235817
+   "close": 8740,
+   "ratio": 29.87,
+   "value": 27320
+  },
+  {
+   "name": "바이넥스",
+   "code": "053030",
+   "market": "KOSDAQ",
+   "close": 11490,
+   "ratio": 29.98,
+   "value": 25260
+  },
+  {
+   "name": "뷰노",
+   "code": "338220",
+   "market": "KOSDAQ",
+   "close": 10380,
+   "ratio": 29.91,
+   "value": 10613
   },
   {
    "name": "뉴온",
    "code": "123840",
    "market": "KOSDAQ",
-   "close": 2745,
-   "ratio": 29.79,
-   "value": 3741
+   "close": 3565,
+   "ratio": 29.87,
+   "value": 4525
   },
   {
    "name": "파라택시스이더리움",
    "code": "290560",
    "market": "KOSDAQ",
-   "close": 2915,
-   "ratio": 29.84,
-   "value": 3220
+   "close": 3785,
+   "ratio": 29.85,
+   "value": 2749
   },
   {
-   "name": "삼진엘앤디",
-   "code": "054090",
+   "name": "제이케이시냅스",
+   "code": "060230",
    "market": "KOSDAQ",
-   "close": 691,
-   "ratio": 29.89,
-   "value": 100
+   "close": 803,
+   "ratio": 29.94,
+   "value": 2036
   },
   {
-   "name": "플라즈맵",
-   "code": "405000",
+   "name": "광진실업",
+   "code": "026910",
    "market": "KOSDAQ",
-   "close": 2865,
-   "ratio": 29.93,
-   "value": 90
+   "close": 920,
+   "ratio": 29.94,
+   "value": 1152
   }
  ],
  "lower": []
